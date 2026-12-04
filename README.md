@@ -1,4 +1,4 @@
-# Cybersecurity Risk Assessment – SME
+# Cybersecurity Risk Assessment SME
 
 ## Project Overview
 This project is part of the course Introduction to Cybersecurity for SMEs.
